@@ -1,0 +1,950 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+body{
+    background-color: white;
+    color: white;
+    
+}
+.container{
+    overflow: hidden;
+}
+/*l'entete*/
+.entete{
+
+    background-color: rgb(21, 20, 20);
+    color: white;
+    height: 700px;
+    background-image: url(hero-bg.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size:  cover;
+    background-attachment: local;
+  
+}
+
+/*le petit titre*/
+.logo{
+    font-family: ui-serif;
+    font-size: 20px;
+    font-style: italic;
+   padding:  30px;
+   padding-left: 70px;
+} 
+
+ /*les liens du menu*/
+.nav-var ul{
+    display: flex;
+    gap: 50px;
+    position: relative;
+    bottom: 70px;
+    right: 50px;
+    justify-content: center;
+    list-style-type: none;
+}
+
+.nav-var li a{
+    text-decoration: none;
+    position: relative;
+    top: 10px;  
+}
+a{
+    color: white;
+}
+
+.actif{
+    color: rgb(249, 192, 5);
+}
+
+.nav-var  a:hover{
+   color: rgb(249, 192, 5);        
+}
+/*les icones*/
+.icone {
+    display: flex;
+    gap: 20px;
+}
+.user{
+  width: 13px; 
+  height:13px;
+  position: relative;
+  left: 72%;
+  bottom: 80px;
+
+}
+
+.user :hover{
+   filter: 
+            invert(48%)/*Transforme le noir en gris pour pouvoir y ajouter une couleur.*/
+            sepia(87%) /*Applique une base de couleur chaude (marron/jaune).*/
+            saturate(2250%) /* Augmente l'intensité à fond pour rendre la couleur très vive.*/
+            hue-rotate(360deg) /* Ajuste la teinte sur la roue des couleurs pour cibler l'orange.*/
+            brightness(102%) /* Règle la luminosité pour que l'icône brille correctement.*/
+            contrast(106%);/* Augmente le contraste pour rendre les contours bien nets.*/
+
+}
+.panier img{
+    width: 15px;
+    height: 15px;
+    position: relative;
+    left: 876px;
+    bottom: 80px;
+}
+.panier :hover{
+     filter: 
+            invert(48%)/*Transforme le noir en gris pour pouvoir y ajouter une couleur.*/
+            sepia(87%) /*Applique une base de couleur chaude (marron/jaune).*/
+            saturate(2250%) /* Augmente l'intensité à fond pour rendre la couleur très vive.*/
+            hue-rotate(360deg) /* Ajuste la teinte sur la roue des couleurs pour cibler l'orange.*/
+            brightness(102%) /* Règle la luminosité pour que l'icône brille correctement.*/
+            contrast(106%);/* Augmente le contraste pour rendre les contours bien nets.*/
+
+}
+.recherche{
+  width: 13px; 
+  height:13px;
+  position: relative;
+  left: 72%;
+  bottom: 80px;
+}
+
+
+.recherche :hover{
+    filter: 
+            invert(48%)/*Transforme le noir en gris pour pouvoir y ajouter une couleur.*/
+            sepia(87%) /*Applique une base de couleur chaude (marron/jaune).*/
+            saturate(2250%) /* Augmente l'intensité à fond pour rendre la couleur très vive.*/
+            hue-rotate(360deg) /* Ajuste la teinte sur la roue des couleurs pour cibler l'orange.*/
+            brightness(102%) /* Règle la luminosité pour que l'icône brille correctement.*/
+            contrast(106%);/* Augmente le contraste pour rendre les contours bien nets.*/
+
+}
+/*premier button*/
+.btn a{
+    background-color: rgb(249, 192, 5);
+    border-radius: 50px;
+    width: 150px;
+    height: 40PX;
+    font-size: 18px;
+    text-align: center;
+    display: flex;       
+    justify-content: center; 
+    align-items: center;     
+    position: relative;
+    left: 1000px;
+    bottom: 110px;
+    text-decoration: none;
+   
+}
+/*premier button SURVOL*/
+.btn :hover{
+    background-color:rgb(249, 168, 5);
+}
+h1{
+    font-family: ui-serif;
+    font-size: 50px;
+    font-style: italic;
+    position: relative;
+    bottom: 50px;
+    padding-left: 70px;
+}
+.paragraphe{
+    position: relative;
+    bottom: 30px;
+    padding-left: 70px;
+    font-size: 17px;
+}
+.but a{
+    background-color: rgb(249, 192, 5);
+    border-radius: 50px;
+    width: 150px;
+    height: 45px;
+    font-size: 18px;
+    text-align: center;
+    display: flex;      
+    justify-content: center; 
+    align-items: center;     
+    position: relative;
+    right: -80px;
+    bottom: -10px;
+    text-decoration: none;
+}
+
+.but :hover{
+    background-color:rgb(249, 168, 5);
+    
+}
+/*main Carte 1*/
+.cartes{
+    display: flex;
+    gap: 60px;
+    
+}
+.carte1{
+    background-color: rgb(11, 14, 32) ;
+    margin: 80px 20px;
+    width: 500px;
+    padding: 20px;
+    border-radius: 10px;
+    height: 220px;
+    position: relative;
+    left: 60px;
+}
+.card{
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    border: 4px solid rgb(249, 168, 5);
+    overflow: hidden;
+    
+}
+.card img{
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    transition: transform 1s ease;
+    
+}
+
+.card img:hover{
+    transform: scale(1.1);
+}
+.content{
+    position: relative;
+    left: 200px;
+    bottom: 170px;
+    
+}
+.title{
+    font-family: ui-serif;
+    font-size: 25px;
+    font-style: italic;
+    gap: 10px;
+    padding: 20px;
+    position: relative;
+    right: 30px;
+    bottom: 5px;
+}
+.discount{
+    font-size: 50px;
+    position: relative;
+    right: 20px;
+    bottom: 15px;
+}
+.off{
+    font-size: 25px;
+    font-family: ui-serif;
+    font-style: italic;
+}
+.order-button{
+    background-color: rgb(249, 192, 5);
+    border-radius: 50px;
+    width: 180px;
+    height: 50px;
+    text-decoration: none;
+    font-size: 18px;
+    text-align: center;
+    display: flex;      
+    justify-content: center; 
+    align-items: center; 
+}
+.order-button:hover{
+    background-color: rgb(249, 168, 5);
+}
+.basket{
+    position: relative;
+    left: 150px;
+    bottom: 30px;
+    width: 15px;
+    height: 15px;
+}
+/*main Carte 2*/
+.carte2{
+    background-color: rgb(11, 14, 32) ;
+    margin: 80px 20px;
+    width: 500px;
+    padding: 20px;
+    border-radius: 10px;
+    height: 220px;
+}
+.carte{
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    border: 4px solid rgb(249, 168, 5);
+    overflow: hidden;
+}
+.carte img{
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    transition: transform 1s ease;
+    object-fit: cover;
+    object-position: center;
+}
+.carte img:hover{
+    transform: scale(1.1);
+}
+.in{
+    color: black;
+    font-size: 30px;
+    font-family: ui-serif;
+    font-style: italic;
+    text-align: center;
+}
+.nav ul {
+     gap: 40px;
+    display: flex;
+    font-size: 20px;
+    justify-content: center;
+    padding: 50px;
+    overflow: hidden;
+    
+}
+.nav ul a {
+   text-decoration: none;
+    color: black;
+    
+}
+
+.nav ul a:focus {
+    border: 2px solid rgba(17, 19, 29, 0.1);
+    border-radius: 12px;
+    background-color:  rgb(11, 14, 32);
+    color: white;
+    width: 90px;
+    height: 35px;
+    text-align: center;
+    display: flex;      
+    justify-content: center; 
+    align-items: center; 
+  
+}
+.menu-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Gère l'espace horizontal et vertical entre les cartes */
+    gap: 10px; 
+   
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+
+}
+/*carte du menu1*/
+
+.menu1-card{
+    background-color: rgb(33, 35, 46);
+    width: 350px;
+    border-radius: 10px;
+    height: 420px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    
+}
+.menu1-image{
+    background-color: white;
+    display: flex;
+    height: 200px;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    border-bottom-left-radius: 40px;  /* Effet de vague ou arrondi inversé du design d'origine */
+}
+.Pizza1 {
+  width: 90%;
+  height: 90%;
+  object-fit: contain; /* Empêche l'étirement et respecte les proportions */
+}
+.menu1-card:hover .Pizza1 {
+  transform: scale(1.1); /* Agrandit l'image de 12% */
+}
+/* Zone de texte inférieure */
+.card1-content {
+  padding: 22px;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  
+}
+.card1-content h3 {
+  margin: 0 0 12px 0;
+  font-size: 20px;
+  
+}
+.card1-content p {
+  margin: 0 0 25px 0;
+  font-size: 15px;
+  color: white;
+  line-height: 1.5;/*hauteur de ligne */
+}
+/* Pied de carte  */
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.dollar {
+  font-size: 16px;
+}
+.card-panier {
+  background-color: #FFC125;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+ /*  Contrôle de la taille de l'icône blanche */
+.card-panier img {
+  width: 18px;
+  height: auto;
+}
+/*carte2 DU MENU*/
+
+.menu2-card{
+    background-color: rgb(33, 35, 46);
+    width: 350px;
+    border-radius: 10px;
+    height: 420px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+   
+}
+.menu2-image{
+    background-color: white;
+    display: flex;
+    height: 200px;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    border-bottom-left-radius: 40px;  /* Effet de vague ou arrondi inversé du design d'origine */
+}
+.Burger{
+  width: 75%;
+  height: 75%;
+  object-fit: contain; /* Empêche l'étirement et respecte les proportions */
+}
+.menu2-card:hover .Burger {
+  transform: scale(1.1); /* Agrandit l'image de 12% */
+}
+/* Zone de texte inférieure */
+.card2-content {
+  padding: 22px;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  
+}
+.card2-content h3 {
+  margin: 0 0 12px 0;
+  font-size: 20px;
+  
+}
+.card2-content p {
+  margin: 0 0 25px 0;
+  font-size: 15px;
+  color: white;
+  line-height: 1.5;/*hauteur de ligne */
+}
+/* Pied de carte  */
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.dollar {
+  font-size: 16px;
+}
+.card-panier {
+  background-color: #FFC125;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+ /*  Contrôle de la taille de l'icône blanche */
+.card-panier img {
+  width: 18px;
+  height: auto;
+}
+
+/*carte3 DU MENU*/
+
+.menu3-card{
+    background-color: rgb(33, 35, 46);
+    width: 350px;
+    border-radius: 10px;
+    height: 420px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+   position: relative;
+   bottom: 430px;
+}
+.menu3-image{
+    background-color: white;
+    display: flex;
+    height: 200px;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    border-bottom-left-radius: 40px;  /* Effet de vague ou arrondi inversé du design d'origine */
+}
+.Pizza2{
+  width: 75%;
+  height: 75%;
+  object-fit: contain; /* Empêche l'étirement et respecte les proportions */
+}
+.menu3-card:hover .Pizza2 {
+  transform: scale(1.1);
+}
+/* Zone de texte inférieure */
+.card3-content {
+  padding: 22px;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  
+}
+.card3-content h3 {
+  margin: 0 0 12px 0;
+  font-size: 20px;
+  
+}
+.card3-content p {
+  margin: 0 0 25px 0;
+  font-size: 15px;
+  color: white;
+  line-height: 1.5;/*hauteur de ligne */
+}
+/* Pied de carte  */
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.dollar {
+  font-size: 16px;
+}
+.card-panier {
+  background-color: #FFC125;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+ /*  Contrôle de la taille de l'icône blanche */
+.card-panier img {
+  width: 18px;
+  height: auto;
+}
+/*carte4 du menu*/
+.menu4-card{
+    background-color: rgb(33, 35, 46);
+    width: 350px;
+    border-radius: 10px;
+    height: 420px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+   position: relative;
+   bottom: 430px;
+}
+.menu4-image{
+    background-color: white;
+    display: flex;
+    height: 200px;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    border-bottom-left-radius: 40px;  /* Effet de vague ou arrondi inversé du design d'origine */
+}
+.Pasta{
+  width: 75%;
+  height: 75%;
+  object-fit: contain; /* Empêche l'étirement et respecte les proportions */
+}
+.menu4-card:hover .Pasta {
+  transform: scale(1.1);
+}
+/* Zone de texte inférieure */
+.card4-content {
+  padding: 22px;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  
+}
+.card4-content h3 {
+  margin: 0 0 12px 0;
+  font-size: 20px;
+  
+}
+.card4-content p {
+  margin: 0 0 25px 0;
+  font-size: 15px;
+  color: white;
+  line-height: 1.5;/*hauteur de ligne */
+}
+/* Pied de carte  */
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.dollar {
+  font-size: 16px;
+}
+.card-panier {
+  background-color: #FFC125;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+ /*  Contrôle de la taille de l'icône blanche */
+.card-panier img {
+  width: 18px;
+  height: auto;
+}
+/*carte5 du menu*/
+.menu5-card{
+    background-color: rgb(33, 35, 46);
+    width: 350px;
+    border-radius: 10px;
+    height: 420px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+   position: relative;
+   bottom: 430px;
+}
+.menu5-image{
+    background-color: white;
+    display: flex;
+    height: 200px;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    border-bottom-left-radius: 40px;  /* Effet de vague ou arrondi inversé du design d'origine */
+}
+.Frite{
+  width: 75%;
+  height: 75%;
+  object-fit: contain; /* Empêche l'étirement et respecte les proportions */
+}
+.menu5-card:hover .Frite {
+  transform: scale(1.1);
+}
+/* Zone de texte inférieure */
+.card5-content {
+  padding: 22px;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  
+}
+.card5-content h3 {
+  margin: 0 0 12px 0;
+  font-size: 20px;
+  
+}
+.card5-content p {
+  margin: 0 0 25px 0;
+  font-size: 15px;
+  color: white;
+  line-height: 1.5;/*hauteur de ligne */
+}
+/* Pied de carte  */
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.dollar {
+  font-size: 16px;
+}
+.card-panier {
+  background-color: #FFC125;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+ /*  Contrôle de la taille de l'icône blanche */
+.card-panier img {
+  width: 18px;
+  height: auto;
+}
+/*carte6 du menu*/
+.menu6-card{
+    background-color: rgb(33, 35, 46);
+    width: 350px;
+    border-radius: 10px;
+    height: 420px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+   position: relative;
+   bottom: 860px;
+}
+.menu6-image{
+    background-color: white;
+    display: flex;
+    height: 200px;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    border-bottom-left-radius: 40px;  /* Effet de vague ou arrondi inversé du design d'origine */
+}
+.Pizza3 {
+  width: 75%;
+  height: 75%;
+  object-fit: contain; /* Empêche l'étirement et respecte les proportions */
+}
+.menu6-card:hover .Pizza3 {
+  transform: scale(1.1);
+}
+/* Zone de texte inférieure */
+.card6-content {
+  padding: 22px;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  
+}
+.card6-content h3 {
+  margin: 0 0 12px 0;
+  font-size: 20px;
+  
+}
+.card6-content p {
+  margin: 0 0 25px 0;
+  font-size: 15px;
+  color: white;
+  line-height: 1.5;/*hauteur de ligne */
+}
+/* Pied de carte  */
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.dollar {
+  font-size: 16px;
+}
+.card-panier {
+  background-color: #FFC125;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+ /*  Contrôle de la taille de l'icône blanche */
+.card-panier img {
+  width: 18px;
+  height: auto;
+}
+/*carte7 du menu*/
+.menu7-card{
+    background-color: rgb(33, 35, 46);
+    width: 350px;
+    border-radius: 10px;
+    height: 420px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+   position: relative;
+   bottom: 850px;
+}
+.menu7-image{
+    background-color: white;
+    display: flex;
+    height: 200px;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    border-bottom-left-radius: 40px;  /* Effet de vague ou arrondi inversé du design d'origine */
+}
+.Burger2 {
+  width: 75%;
+  height: 75%;
+  object-fit: contain; /* Empêche l'étirement et respecte les proportions */
+}
+.menu7-card:hover .Burger2 {
+  transform: scale(1.1);
+}
+/* Zone de texte inférieure */
+.card7-content {
+  padding: 22px;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  
+}
+.card7-content h3 {
+  margin: 0 0 12px 0;
+  font-size: 20px;
+  
+}
+.card7-content p {
+  margin: 0 0 25px 0;
+  font-size: 15px;
+  color: white;
+  line-height: 1.5;/*hauteur de ligne */
+}
+/* Pied de carte  */
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.dollar {
+  font-size: 16px;
+}
+.card-panier {
+  background-color: #FFC125;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+ /*  Contrôle de la taille de l'icône blanche */
+.card-panier img {
+  width: 18px;
+  height: auto;
+}
+/*cartE8 du menu*/
+.menu8-card{
+    background-color: rgb(33, 35, 46);
+    width: 350px;
+    border-radius: 10px;
+    height: 420px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+   position: relative;
+   bottom: 850px;
+}
+.menu8-image{
+    background-color: white;
+    display: flex;
+    height: 200px;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    border-bottom-left-radius: 40px;  /* Effet de vague ou arrondi inversé du design d'origine */
+}
+.Burger3 {
+  width: 75%;
+  height: 75%;
+  object-fit: contain; /* Empêche l'étirement et respecte les proportions */
+}
+.menu8-card:hover .Burger3 {
+  transform: scale(1.1);
+}
+/* Zone de texte inférieure */
+.card8-content {
+  padding: 22px;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  
+}
+.card8-content h3 {
+  margin: 0 0 12px 0;
+  font-size: 20px;
+  
+}
+.card8-content p {
+  margin: 0 0 25px 0;
+  font-size: 15px;
+  color: white;
+  line-height: 1.5;/*hauteur de ligne */
+}
+/* Pied de carte  */
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.dollar {
+  font-size: 16px;
+}
+.card-panier {
+  background-color: #FFC125;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+ /*  Contrôle de la taille de l'icône blanche */
+.card-panier img {
+  width: 18px;
+  height: auto;
+}
+
+/*cartE 9 du menu*/
+.menu9-card{
+    background-color: rgb(33, 35, 46);
+    width: 350px;
+    border-radius: 10px;
+    height: 420px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+   position: relative;
+   bottom: 1280px;
+}
+.menu9-image{
+    background-color: white;
+    display: flex;
+    height: 200px;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    border-bottom-left-radius: 40px;  /* Effet de vague ou arrondi inversé du design d'origine */
+}
+.Pasta2{
+  width: 75%;
+  height: 75%;
+  object-fit: contain; /* Empêche l'étirement et respecte les proportions */
+}
+.menu9-card:hover .Pasta2 {
+  transform: scale(1.1);
+}
+/* Zone de texte inférieure */
+.card9-content {
+  padding: 22px;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  
+}
+.card9-content h3 {
+  margin: 0 0 12px 0;
+  font-size: 20px;
+  
+}
+.card9-content p {
+  margin: 0 0 25px 0;
+  font-size: 15px;
+  color: white;
+  line-height: 1.5;/*hauteur de ligne */
+}
+/* Pied de carte  */
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.dollar {
+  font-size: 16px;
+}
+.card-panier {
+  background-color: #FFC125;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+ /*  Contrôle de la taille de l'icône blanche */
+.card-panier img {
+  width: 18px;
+  height: auto;
+}
